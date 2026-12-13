@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "cite-check: citation verification for manuscripts and grants"
+abstract: "Verifies every citation in a manuscript, grant or reference list against four distinct failure modes: fabricated or garbled records, retractions and expressions of concern, citations that do not support the sentence they are attached to, and inconsistency with the reference library. Built around the finding that a resolvable DOI paired with an invented title is the dominant fabrication pattern, so identifier resolution alone proves nothing."
+type: software
+authors:
+  - family-names: Decker
+    given-names: Stephen
+    alias: stdecker
+version: "0.1.0"
+date-released: "2026-12-12"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/stdecker/cite-check"
+keywords:
+  - "citation verification"
+  - "research integrity"
+  - "retraction"
+  - "reference management"
+  - "Claude skill"
