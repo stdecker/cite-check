@@ -36,3 +36,13 @@ git clone <this repo> ~/.claude/skills/cite-check
 ## Status
 
 Tested on a real manuscript's reference list. Found a stale ahead-of-print citation, 14 in-text citations with no reference entries, three claims attached to references that don't carry them, and an outdated novelty claim.
+
+## License
+
+Copyright (C) 2026 Stephen Decker
+
+Licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE).
+
+You may use, modify and redistribute this, including commercially. Derivative
+works must carry the same license and keep this notice, so the credit and the
+freedoms travel together.
