@@ -8,7 +8,7 @@ authors:
     given-names: Stephen
     alias: stdecker
     orcid: "https://orcid.org/0000-0001-5867-1294"
-version: "0.1.0"
+version: "0.1.1"
 date-released: "2026-12-12"
 license: GPL-3.0-or-later
 repository-code: "https://github.com/stdecker/cite-check"
